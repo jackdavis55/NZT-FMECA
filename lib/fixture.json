@@ -1,0 +1,2262 @@
+{
+  "plants": [
+    {
+      "id": "NZT-DEMO",
+      "name": "NZT Carbon Capture (Demo)",
+      "description": "Fictional Net Zero Teesside-inspired post-combustion carbon capture plant."
+    }
+  ],
+  "systems": [
+    {
+      "id": "CAP",
+      "plant_id": "NZT-DEMO",
+      "name": "Amine Capture",
+      "description": "Absorb CO₂ from conditioned flue gas."
+    },
+    {
+      "id": "STR",
+      "plant_id": "NZT-DEMO",
+      "name": "CO₂ Stripping & Reboiler",
+      "description": "Regenerate rich amine and release captured CO₂."
+    },
+    {
+      "id": "DRY",
+      "plant_id": "NZT-DEMO",
+      "name": "CO₂ Dehydration & Purification",
+      "description": "Meet product moisture and quality limits."
+    },
+    {
+      "id": "CMP",
+      "plant_id": "NZT-DEMO",
+      "name": "CO₂ Compression",
+      "description": "Raise CO₂ to export pressure."
+    },
+    {
+      "id": "UTL",
+      "plant_id": "NZT-DEMO",
+      "name": "Process Utilities",
+      "description": "Provide steam and cooling water."
+    },
+    {
+      "id": "IA",
+      "plant_id": "NZT-DEMO",
+      "name": "Instrument Air & Nitrogen",
+      "description": "Supply clean instrument air and inert gas."
+    },
+    {
+      "id": "ELE",
+      "plant_id": "NZT-DEMO",
+      "name": "Electrical Distribution",
+      "description": "Distribute normal and standby power."
+    },
+    {
+      "id": "INS",
+      "plant_id": "NZT-DEMO",
+      "name": "Instrumentation & Controls",
+      "description": "Provide monitoring, regulatory control and protection."
+    },
+    {
+      "id": "EXP",
+      "plant_id": "NZT-DEMO",
+      "name": "CO₂ Metering & Transfer",
+      "description": "Meter and isolate CO₂ at the export boundary."
+    }
+  ],
+  "assets": [
+    {
+      "id": "A-101",
+      "system_id": "CAP",
+      "parent_id": null,
+      "tag": "A-101",
+      "name": "CO₂ absorber",
+      "function": "Absorb CO₂ into circulating solvent"
+    },
+    {
+      "id": "P-101A",
+      "system_id": "CAP",
+      "parent_id": "A-101",
+      "tag": "P-101A",
+      "name": "Amine circulation pump",
+      "function": "Circulate lean amine to the absorber"
+    },
+    {
+      "id": "P-101B",
+      "system_id": "CAP",
+      "parent_id": "A-101",
+      "tag": "P-101B",
+      "name": "Standby circulation pump",
+      "function": "Provide standby solvent circulation"
+    },
+    {
+      "id": "F-105",
+      "system_id": "CAP",
+      "parent_id": "A-101",
+      "tag": "F-105",
+      "name": "Flue gas booster fan",
+      "function": "Maintain gas flow into the absorber"
+    },
+    {
+      "id": "V-107",
+      "system_id": "CAP",
+      "parent_id": "A-101",
+      "tag": "V-107",
+      "name": "Solvent filter",
+      "function": "Remove particulate from solvent"
+    },
+    {
+      "id": "T-201",
+      "system_id": "STR",
+      "parent_id": null,
+      "tag": "T-201",
+      "name": "Solvent stripper",
+      "function": "Separate CO₂ from rich solvent"
+    },
+    {
+      "id": "E-201",
+      "system_id": "STR",
+      "parent_id": "T-201",
+      "tag": "E-201",
+      "name": "Stripper reboiler",
+      "function": "Supply regeneration duty"
+    },
+    {
+      "id": "V-204",
+      "system_id": "STR",
+      "parent_id": "T-201",
+      "tag": "V-204",
+      "name": "Reflux drum",
+      "function": "Collect condensed stripper overhead"
+    },
+    {
+      "id": "P-205",
+      "system_id": "STR",
+      "parent_id": "T-201",
+      "tag": "P-205",
+      "name": "Reflux pump",
+      "function": "Return condensate to the stripper"
+    },
+    {
+      "id": "E-206",
+      "system_id": "STR",
+      "parent_id": "T-201",
+      "tag": "E-206",
+      "name": "Rich lean exchanger",
+      "function": "Recover solvent heat"
+    },
+    {
+      "id": "D-210",
+      "system_id": "DRY",
+      "parent_id": null,
+      "tag": "D-210",
+      "name": "Dehydration train",
+      "function": "Remove water from the product stream"
+    },
+    {
+      "id": "V-210",
+      "system_id": "DRY",
+      "parent_id": "D-210",
+      "tag": "V-210",
+      "name": "Adsorber bed",
+      "function": "Adsorb water during service"
+    },
+    {
+      "id": "XV-214",
+      "system_id": "DRY",
+      "parent_id": "D-210",
+      "tag": "XV-214",
+      "name": "Dryer switching valve",
+      "function": "Switch beds between service and regeneration"
+    },
+    {
+      "id": "E-215",
+      "system_id": "DRY",
+      "parent_id": "D-210",
+      "tag": "E-215",
+      "name": "Regeneration heater",
+      "function": "Heat regeneration gas"
+    },
+    {
+      "id": "AI-216",
+      "system_id": "DRY",
+      "parent_id": "D-210",
+      "tag": "AI-216",
+      "name": "Moisture analyzer",
+      "function": "Verify water content at dryer outlet"
+    },
+    {
+      "id": "K-300",
+      "system_id": "CMP",
+      "parent_id": null,
+      "tag": "K-300",
+      "name": "Compression train",
+      "function": "Deliver pressurised CO₂"
+    },
+    {
+      "id": "K-301",
+      "system_id": "CMP",
+      "parent_id": "K-300",
+      "tag": "K-301",
+      "name": "CO₂ compressor",
+      "function": "Compress dry CO₂"
+    },
+    {
+      "id": "E-303",
+      "system_id": "CMP",
+      "parent_id": "K-300",
+      "tag": "E-303",
+      "name": "Compressor aftercooler",
+      "function": "Control discharge temperature"
+    },
+    {
+      "id": "P-304",
+      "system_id": "CMP",
+      "parent_id": "K-300",
+      "tag": "P-304",
+      "name": "Lube oil pump",
+      "function": "Supply bearing lubrication"
+    },
+    {
+      "id": "FV-305",
+      "system_id": "CMP",
+      "parent_id": "K-300",
+      "tag": "FV-305",
+      "name": "Anti-surge valve",
+      "function": "Recycle flow during low throughput"
+    },
+    {
+      "id": "U-400",
+      "system_id": "UTL",
+      "parent_id": null,
+      "tag": "U-400",
+      "name": "Utility header",
+      "function": "Distribute shared process services"
+    },
+    {
+      "id": "P-401",
+      "system_id": "UTL",
+      "parent_id": "U-400",
+      "tag": "P-401",
+      "name": "Cooling water pump",
+      "function": "Circulate cooling water"
+    },
+    {
+      "id": "E-402",
+      "system_id": "UTL",
+      "parent_id": "U-400",
+      "tag": "E-402",
+      "name": "Cooling tower cell",
+      "function": "Reject plant heat"
+    },
+    {
+      "id": "PCV-403",
+      "system_id": "UTL",
+      "parent_id": "U-400",
+      "tag": "PCV-403",
+      "name": "Steam pressure station",
+      "function": "Supply reduced-pressure steam"
+    },
+    {
+      "id": "V-404",
+      "system_id": "UTL",
+      "parent_id": "U-400",
+      "tag": "V-404",
+      "name": "Condensate receiver",
+      "function": "Collect steam condensate"
+    },
+    {
+      "id": "U-500",
+      "system_id": "IA",
+      "parent_id": null,
+      "tag": "U-500",
+      "name": "Pneumatic utilities",
+      "function": "Distribute dry air and nitrogen"
+    },
+    {
+      "id": "K-501",
+      "system_id": "IA",
+      "parent_id": "U-500",
+      "tag": "K-501",
+      "name": "Air compressor",
+      "function": "Maintain instrument air pressure"
+    },
+    {
+      "id": "D-502",
+      "system_id": "IA",
+      "parent_id": "U-500",
+      "tag": "D-502",
+      "name": "Instrument air dryer",
+      "function": "Maintain low dew point"
+    },
+    {
+      "id": "V-503",
+      "system_id": "IA",
+      "parent_id": "U-500",
+      "tag": "V-503",
+      "name": "Air receiver",
+      "function": "Buffer transient air demand"
+    },
+    {
+      "id": "PCV-504",
+      "system_id": "IA",
+      "parent_id": "U-500",
+      "tag": "PCV-504",
+      "name": "Nitrogen regulator",
+      "function": "Regulate blanket gas pressure"
+    },
+    {
+      "id": "SW-600",
+      "system_id": "ELE",
+      "parent_id": null,
+      "tag": "SW-600",
+      "name": "Main switchboard",
+      "function": "Distribute high-voltage power"
+    },
+    {
+      "id": "MCC-1",
+      "system_id": "ELE",
+      "parent_id": "SW-600",
+      "tag": "MCC-1",
+      "name": "Motor control centre",
+      "function": "Feed capture and utility motors"
+    },
+    {
+      "id": "TX-602",
+      "system_id": "ELE",
+      "parent_id": "SW-600",
+      "tag": "TX-602",
+      "name": "Auxiliary transformer",
+      "function": "Supply low-voltage auxiliaries"
+    },
+    {
+      "id": "UPS-603",
+      "system_id": "ELE",
+      "parent_id": "SW-600",
+      "tag": "UPS-603",
+      "name": "Control UPS",
+      "function": "Bridge short interruptions to control loads"
+    },
+    {
+      "id": "GEN-604",
+      "system_id": "ELE",
+      "parent_id": "SW-600",
+      "tag": "GEN-604",
+      "name": "Standby generator",
+      "function": "Supply essential services during outages"
+    },
+    {
+      "id": "DCS-700",
+      "system_id": "INS",
+      "parent_id": null,
+      "tag": "DCS-700",
+      "name": "Control system",
+      "function": "Coordinate plant process control"
+    },
+    {
+      "id": "SIS-701",
+      "system_id": "INS",
+      "parent_id": "DCS-700",
+      "tag": "SIS-701",
+      "name": "Safety controller",
+      "function": "Process protective trip inputs"
+    },
+    {
+      "id": "PT-702",
+      "system_id": "INS",
+      "parent_id": "DCS-700",
+      "tag": "PT-702",
+      "name": "Absorber pressure transmitter",
+      "function": "Measure absorber pressure"
+    },
+    {
+      "id": "FT-703",
+      "system_id": "INS",
+      "parent_id": "DCS-700",
+      "tag": "FT-703",
+      "name": "Solvent flow transmitter",
+      "function": "Measure lean solvent circulation"
+    },
+    {
+      "id": "AI-704",
+      "system_id": "INS",
+      "parent_id": "DCS-700",
+      "tag": "AI-704",
+      "name": "CO₂ gas analyzer",
+      "function": "Measure product CO₂ composition"
+    },
+    {
+      "id": "U-800",
+      "system_id": "EXP",
+      "parent_id": null,
+      "tag": "U-800",
+      "name": "Export station",
+      "function": "Route compliant CO₂ to export"
+    },
+    {
+      "id": "FT-801",
+      "system_id": "EXP",
+      "parent_id": "U-800",
+      "tag": "FT-801",
+      "name": "Fiscal flow meter",
+      "function": "Record export flow"
+    },
+    {
+      "id": "XV-802",
+      "system_id": "EXP",
+      "parent_id": "U-800",
+      "tag": "XV-802",
+      "name": "Export isolation valve",
+      "function": "Isolate the export boundary"
+    },
+    {
+      "id": "PT-803",
+      "system_id": "EXP",
+      "parent_id": "U-800",
+      "tag": "PT-803",
+      "name": "Export pressure transmitter",
+      "function": "Monitor pressure at the boundary"
+    },
+    {
+      "id": "V-804",
+      "system_id": "EXP",
+      "parent_id": "U-800",
+      "tag": "V-804",
+      "name": "Export knock-out vessel",
+      "function": "Collect residual liquid upstream of transfer"
+    }
+  ],
+  "failure_modes": [
+    {
+      "id": "FM-001",
+      "asset_id": "A-101",
+      "name": "Solvent foaming",
+      "cause": "Degradation products accumulate",
+      "local_effect": "Solvent carryover",
+      "plant_effect": "Reduced capture efficiency",
+      "controls": "Differential pressure trend",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 2,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-001-B",
+      "asset_id": "A-101",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-002",
+      "asset_id": "P-101A",
+      "name": "Bearing failure",
+      "cause": "Lubrication degradation",
+      "local_effect": "Loss of circulation",
+      "plant_effect": "Capture train trip",
+      "controls": "Vibration monitoring",
+      "severity": 5,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-002-B",
+      "asset_id": "P-101A",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-003",
+      "asset_id": "P-101B",
+      "name": "Failure to start",
+      "cause": "Starter relay degrades",
+      "local_effect": "Standby pump unavailable",
+      "plant_effect": "Loss of backup circulation",
+      "controls": "Auto-start proof test",
+      "severity": 2,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-004",
+      "asset_id": "F-105",
+      "name": "Loss of airflow",
+      "cause": "Fouling of fan impeller",
+      "local_effect": "Flow falls below setpoint",
+      "plant_effect": "Capture throughput reduced",
+      "controls": "Flow and vibration alarms",
+      "severity": 3,
+      "likelihood": 1,
+      "detection": 1,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-005",
+      "asset_id": "V-107",
+      "name": "Filter blockage",
+      "cause": "Solids loading",
+      "local_effect": "High pressure drop",
+      "plant_effect": "Reduced solvent flow",
+      "controls": "Differential pressure alarm",
+      "severity": 4,
+      "likelihood": 2,
+      "detection": 2,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-006",
+      "asset_id": "T-201",
+      "name": "Column flooding",
+      "cause": "Excess vapor generation",
+      "local_effect": "Loss of separation",
+      "plant_effect": "Reduced CO₂ production",
+      "controls": "Column differential pressure alarm",
+      "severity": 2,
+      "likelihood": 3,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-006-B",
+      "asset_id": "T-201",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-007",
+      "asset_id": "E-201",
+      "name": "Tube fouling",
+      "cause": "Solvent deposits",
+      "local_effect": "Low heat transfer",
+      "plant_effect": "Reduced regeneration capacity",
+      "controls": "Approach temperature trend",
+      "severity": 5,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-007-B",
+      "asset_id": "E-201",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-008",
+      "asset_id": "V-204",
+      "name": "High liquid level",
+      "cause": "Outlet restriction",
+      "local_effect": "Liquid carryover",
+      "plant_effect": "Moisture spike at treatment inlet",
+      "controls": "High-high level trip",
+      "severity": 4,
+      "likelihood": 1,
+      "detection": 1,
+      "status": "Draft"
+    },
+    {
+      "id": "FM-009",
+      "asset_id": "P-205",
+      "name": "Seal leak",
+      "cause": "Seal faces wear",
+      "local_effect": "Loss of containment",
+      "plant_effect": "Regeneration train interruption",
+      "controls": "Local inspection",
+      "severity": 2,
+      "likelihood": 2,
+      "detection": 2,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-010",
+      "asset_id": "E-206",
+      "name": "Internal leakage",
+      "cause": "Tube corrosion",
+      "local_effect": "Solvent cross-contamination",
+      "plant_effect": "Increased regeneration duty",
+      "controls": "Solvent sampling",
+      "severity": 3,
+      "likelihood": 3,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-011",
+      "asset_id": "D-210",
+      "name": "Moisture breakthrough",
+      "cause": "Desiccant exhaustion",
+      "local_effect": "Elevated outlet moisture",
+      "plant_effect": "Off-spec export",
+      "controls": "Outlet moisture analyzer",
+      "severity": 4,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-011-B",
+      "asset_id": "D-210",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-012",
+      "asset_id": "V-210",
+      "name": "Bed channeling",
+      "cause": "Packing settles",
+      "local_effect": "Uneven contacting",
+      "plant_effect": "Shortened drying cycle",
+      "controls": "Bed differential pressure",
+      "severity": 5,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-012-B",
+      "asset_id": "V-210",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-013",
+      "asset_id": "XV-214",
+      "name": "Fails to travel",
+      "cause": "Actuator air restriction",
+      "local_effect": "Bed sequence interrupted",
+      "plant_effect": "Treatment capacity lost",
+      "controls": "Position feedback",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 2,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-014",
+      "asset_id": "E-215",
+      "name": "Loss of heat duty",
+      "cause": "Heating element fails",
+      "local_effect": "Incomplete regeneration",
+      "plant_effect": "Reduced dryer availability",
+      "controls": "Outlet temperature alarm",
+      "severity": 4,
+      "likelihood": 3,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-016",
+      "asset_id": "K-300",
+      "name": "Train trips",
+      "cause": "Unstable suction pressure",
+      "local_effect": "Loss of discharge pressure",
+      "plant_effect": "Export interruption",
+      "controls": "Suction pressure monitoring",
+      "severity": 3,
+      "likelihood": 1,
+      "detection": 1,
+      "status": "Draft"
+    },
+    {
+      "id": "FM-016-B",
+      "asset_id": "K-300",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Draft"
+    },
+    {
+      "id": "FM-017",
+      "asset_id": "K-301",
+      "name": "Dry gas seal leakage",
+      "cause": "Seal contamination",
+      "local_effect": "Seal vent flow increases",
+      "plant_effect": "Compressor trip and export loss",
+      "controls": "Seal flow and pressure monitoring",
+      "severity": 5,
+      "likelihood": 5,
+      "detection": 4,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-017-B",
+      "asset_id": "K-301",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-018",
+      "asset_id": "E-303",
+      "name": "Cooling loss",
+      "cause": "Cooling circuit restriction",
+      "local_effect": "Discharge temperature rises",
+      "plant_effect": "Compression derate",
+      "controls": "Discharge temperature alarm",
+      "severity": 2,
+      "likelihood": 3,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-019",
+      "asset_id": "P-304",
+      "name": "Low oil pressure",
+      "cause": "Suction strainer blocks",
+      "local_effect": "Lubrication falls below limit",
+      "plant_effect": "Compressor trip",
+      "controls": "Low pressure trip",
+      "severity": 3,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-020",
+      "asset_id": "FV-305",
+      "name": "Valve sticks shut",
+      "cause": "Stem friction",
+      "local_effect": "Surge protection impaired",
+      "plant_effect": "Compressor damage",
+      "controls": "Travel feedback and stroke test",
+      "severity": 5,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-021",
+      "asset_id": "U-400",
+      "name": "Header isolation",
+      "cause": "Valve position error",
+      "local_effect": "Utility supply interrupted",
+      "plant_effect": "Multiple systems derate",
+      "controls": "Isolation register",
+      "severity": 2,
+      "likelihood": 2,
+      "detection": 2,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-021-B",
+      "asset_id": "U-400",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-022",
+      "asset_id": "P-401",
+      "name": "Impeller erosion",
+      "cause": "Suspended particles",
+      "local_effect": "Reduced cooling flow",
+      "plant_effect": "Reduced compression throughput",
+      "controls": "Flow trend",
+      "severity": 3,
+      "likelihood": 3,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-022-B",
+      "asset_id": "P-401",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-023",
+      "asset_id": "E-402",
+      "name": "Fan speed loss",
+      "cause": "Drive fault",
+      "local_effect": "Warm return water",
+      "plant_effect": "Reduced cooling margin",
+      "controls": "Cooling water temperature alarm",
+      "severity": 4,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-024",
+      "asset_id": "PCV-403",
+      "name": "Regulator hunts",
+      "cause": "Controller tuning drift",
+      "local_effect": "Unstable steam pressure",
+      "plant_effect": "Regeneration variability",
+      "controls": "Pressure trend",
+      "severity": 2,
+      "likelihood": 1,
+      "detection": 1,
+      "status": "Draft"
+    },
+    {
+      "id": "FM-025",
+      "asset_id": "V-404",
+      "name": "Overflow",
+      "cause": "Return pump unavailable",
+      "local_effect": "Loss of condensate",
+      "plant_effect": "Increased utility demand",
+      "controls": "Level alarm",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 2,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-026",
+      "asset_id": "U-500",
+      "name": "Supply pressure low",
+      "cause": "Demand exceeds capacity",
+      "local_effect": "Pneumatic reserve depleted",
+      "plant_effect": "Loss of valve availability",
+      "controls": "Header pressure alarm",
+      "severity": 4,
+      "likelihood": 3,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-026-B",
+      "asset_id": "U-500",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-027",
+      "asset_id": "K-501",
+      "name": "Compressor unloads",
+      "cause": "Unloader valve fails",
+      "local_effect": "Reduced air capacity",
+      "plant_effect": "Valve actuation restricted",
+      "controls": "Pressure and running feedback",
+      "severity": 2,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-027-B",
+      "asset_id": "K-501",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-028",
+      "asset_id": "D-502",
+      "name": "Dew point rises",
+      "cause": "Desiccant depleted",
+      "local_effect": "Moisture enters header",
+      "plant_effect": "Valve actuator sticking",
+      "controls": "Dew point alarm",
+      "severity": 3,
+      "likelihood": 1,
+      "detection": 1,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-029",
+      "asset_id": "V-503",
+      "name": "Receiver leakage",
+      "cause": "Drain valve sticks open",
+      "local_effect": "Buffer capacity drops",
+      "plant_effect": "Low pressure during demand peaks",
+      "controls": "Drain inspection and pressure trend",
+      "severity": 4,
+      "likelihood": 2,
+      "detection": 2,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-031",
+      "asset_id": "SW-600",
+      "name": "Feeder trip",
+      "cause": "Insulation degradation",
+      "local_effect": "Supply interruption",
+      "plant_effect": "Capture throughput loss",
+      "controls": "Protection relay indication",
+      "severity": 3,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-031-B",
+      "asset_id": "SW-600",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-032",
+      "asset_id": "MCC-1",
+      "name": "Busbar fault",
+      "cause": "Insulation tracking",
+      "local_effect": "Multiple motor feeders lost",
+      "plant_effect": "Capture train unavailable",
+      "controls": "Protection relay and inspection",
+      "severity": 5,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Draft"
+    },
+    {
+      "id": "FM-032-B",
+      "asset_id": "MCC-1",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Draft"
+    },
+    {
+      "id": "FM-033",
+      "asset_id": "TX-602",
+      "name": "Overtemperature",
+      "cause": "Cooling path obstructed",
+      "local_effect": "Reduced loading capability",
+      "plant_effect": "Auxiliary feeders constrained",
+      "controls": "Winding temperature indication",
+      "severity": 2,
+      "likelihood": 2,
+      "detection": 2,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-034",
+      "asset_id": "UPS-603",
+      "name": "Battery capacity loss",
+      "cause": "Cell degradation",
+      "local_effect": "Short backup duration",
+      "plant_effect": "Control availability reduced",
+      "controls": "Battery discharge testing",
+      "severity": 5,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-035",
+      "asset_id": "GEN-604",
+      "name": "Fails to start",
+      "cause": "Starting battery depleted",
+      "local_effect": "Standby power unavailable",
+      "plant_effect": "Essential service availability reduced",
+      "controls": "Scheduled start test",
+      "severity": 4,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-036",
+      "asset_id": "DCS-700",
+      "name": "Controller unavailable",
+      "cause": "Backplane hardware fault",
+      "local_effect": "Loss of control group",
+      "plant_effect": "Process derates or trips",
+      "controls": "Controller diagnostics",
+      "severity": 2,
+      "likelihood": 1,
+      "detection": 1,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-036-B",
+      "asset_id": "DCS-700",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-037",
+      "asset_id": "SIS-701",
+      "name": "Input fails latched",
+      "cause": "Input module fault",
+      "local_effect": "Trip demand not detected",
+      "plant_effect": "Protective function impaired",
+      "controls": "Diagnostic checks and proof testing",
+      "severity": 5,
+      "likelihood": 4,
+      "detection": 5,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-037-B",
+      "asset_id": "SIS-701",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-038",
+      "asset_id": "PT-702",
+      "name": "Pressure reading frozen",
+      "cause": "Impulse line blockage",
+      "local_effect": "Pressure drift undetected",
+      "plant_effect": "Control response degraded",
+      "controls": "Independent pressure indication",
+      "severity": 4,
+      "likelihood": 3,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-039",
+      "asset_id": "FT-703",
+      "name": "Reading drifts",
+      "cause": "Sensor deposits",
+      "local_effect": "Incorrect flow feedback",
+      "plant_effect": "Capture efficiency falls",
+      "controls": "Independent flow check",
+      "severity": 2,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-040",
+      "asset_id": "AI-704",
+      "name": "Analyzer unavailable",
+      "cause": "Sample filter blockage",
+      "local_effect": "Quality reading lost",
+      "plant_effect": "Export quality unavailable",
+      "controls": "Sample flow alarm",
+      "severity": 3,
+      "likelihood": 1,
+      "detection": 1,
+      "status": "Draft"
+    },
+    {
+      "id": "FM-041",
+      "asset_id": "U-800",
+      "name": "Export isolation",
+      "cause": "Boundary shutdown demand",
+      "local_effect": "Transfer stops",
+      "plant_effect": "Capture curtailment",
+      "controls": "Export pressure and valve status",
+      "severity": 4,
+      "likelihood": 2,
+      "detection": 2,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-041-B",
+      "asset_id": "U-800",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-042",
+      "asset_id": "FT-801",
+      "name": "Measurement drift",
+      "cause": "Sensor calibration drift",
+      "local_effect": "Uncertain metered volume",
+      "plant_effect": "Export reconciliation error",
+      "controls": "Meter proving",
+      "severity": 2,
+      "likelihood": 3,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-042-B",
+      "asset_id": "FT-801",
+      "name": "Performance degrades",
+      "cause": "Gradual drift during service",
+      "local_effect": "Equipment loses operating margin",
+      "plant_effect": "Plant availability declines",
+      "controls": "Operating trend review",
+      "severity": 3,
+      "likelihood": 2,
+      "detection": 3,
+      "status": "Approved"
+    },
+    {
+      "id": "FM-043",
+      "asset_id": "XV-802",
+      "name": "Valve fails open on demand",
+      "cause": "Actuator coupling shears",
+      "local_effect": "Boundary isolation unavailable",
+      "plant_effect": "Isolation function compromised",
+      "controls": "Partial stroke testing",
+      "severity": 5,
+      "likelihood": 4,
+      "detection": 4,
+      "status": "Reviewed"
+    },
+    {
+      "id": "FM-044",
+      "asset_id": "PT-803",
+      "name": "Pressure reading biased",
+      "cause": "Sensor degradation",
+      "local_effect": "Incorrect export pressure",
+      "plant_effect": "Boundary control degraded",
+      "controls": "Cross-check against independent gauge",
+      "severity": 4,
+      "likelihood": 1,
+      "detection": 1,
+      "status": "Approved"
+    }
+  ],
+  "spvs": [
+    {
+      "id": "SPV-002",
+      "asset_id": "P-101A",
+      "failure_mode_id": "FM-002",
+      "redundancy": "Partial",
+      "rationale": "Capture train trip. Confirm available redundancy and recovery.",
+      "mitigation": "Verify effectiveness of vibration monitoring and review contingency.",
+      "status": "Open"
+    },
+    {
+      "id": "SPV-007",
+      "asset_id": "E-201",
+      "failure_mode_id": "FM-007",
+      "redundancy": "None",
+      "rationale": "Reduced regeneration capacity. Confirm available redundancy and recovery.",
+      "mitigation": "Verify effectiveness of approach temperature trend and review contingency.",
+      "status": "Open"
+    },
+    {
+      "id": "SPV-012",
+      "asset_id": "V-210",
+      "failure_mode_id": "FM-012",
+      "redundancy": "None",
+      "rationale": "Shortened drying cycle. Confirm available redundancy and recovery.",
+      "mitigation": "Verify effectiveness of bed differential pressure and review contingency.",
+      "status": "Mitigated"
+    },
+    {
+      "id": "SPV-017",
+      "asset_id": "K-301",
+      "failure_mode_id": "FM-017",
+      "redundancy": "None",
+      "rationale": "Compressor trip and export loss. Confirm available redundancy and recovery.",
+      "mitigation": "Verify effectiveness of seal flow and pressure monitoring and review contingency.",
+      "status": "Open"
+    },
+    {
+      "id": "SPV-020",
+      "asset_id": "FV-305",
+      "failure_mode_id": "FM-020",
+      "redundancy": "None",
+      "rationale": "Compressor damage. Confirm available redundancy and recovery.",
+      "mitigation": "Verify effectiveness of travel feedback and stroke test and review contingency.",
+      "status": "Open"
+    },
+    {
+      "id": "SPV-032",
+      "asset_id": "MCC-1",
+      "failure_mode_id": "FM-032",
+      "redundancy": "None",
+      "rationale": "Capture train unavailable. Confirm available redundancy and recovery.",
+      "mitigation": "Verify effectiveness of protection relay and inspection and review contingency.",
+      "status": "Open"
+    },
+    {
+      "id": "SPV-034",
+      "asset_id": "UPS-603",
+      "failure_mode_id": "FM-034",
+      "redundancy": "Partial",
+      "rationale": "Control availability reduced. Confirm available redundancy and recovery.",
+      "mitigation": "Verify effectiveness of battery discharge testing and review contingency.",
+      "status": "Open"
+    },
+    {
+      "id": "SPV-037",
+      "asset_id": "SIS-701",
+      "failure_mode_id": "FM-037",
+      "redundancy": "None",
+      "rationale": "Protective function impaired. Confirm available redundancy and recovery.",
+      "mitigation": "Verify effectiveness of diagnostic checks and proof testing and review contingency.",
+      "status": "Open"
+    },
+    {
+      "id": "SPV-043",
+      "asset_id": "XV-802",
+      "failure_mode_id": "FM-043",
+      "redundancy": "None",
+      "rationale": "Isolation function compromised. Confirm available redundancy and recovery.",
+      "mitigation": "Verify effectiveness of partial stroke testing and review contingency.",
+      "status": "Open"
+    }
+  ],
+  "maintenance_tasks": [
+    {
+      "id": "PM-001",
+      "failure_mode_id": "FM-001",
+      "name": "Differential pressure trend",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-11-29",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-001",
+      "failure_mode_id": "FM-001",
+      "name": "Trend review for A-101",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-12-03",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-002",
+      "failure_mode_id": "FM-002",
+      "name": "Vibration monitoring",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-12-06",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-002",
+      "failure_mode_id": "FM-002",
+      "name": "Trend review for P-101A",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-12-14",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-003",
+      "failure_mode_id": "FM-003",
+      "name": "Auto-start proof test",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-12-13",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-003",
+      "failure_mode_id": "FM-003",
+      "name": "Trend review for P-101B",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-12-25",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-004",
+      "failure_mode_id": "FM-004",
+      "name": "Flow and vibration alarms",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-12-20",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-004",
+      "failure_mode_id": "FM-004",
+      "name": "Trend review for F-105",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-01-05",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-005",
+      "failure_mode_id": "FM-005",
+      "name": "Differential pressure alarm",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-12-27",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-005",
+      "failure_mode_id": "FM-005",
+      "name": "Trend review for V-107",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-01-16",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-006",
+      "failure_mode_id": "FM-006",
+      "name": "Column differential pressure alarm",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-01-03",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-006",
+      "failure_mode_id": "FM-006",
+      "name": "Trend review for T-201",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-01-27",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-007",
+      "failure_mode_id": "FM-007",
+      "name": "Approach temperature trend",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-01-10",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-007",
+      "failure_mode_id": "FM-007",
+      "name": "Trend review for E-201",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-02-07",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-008",
+      "failure_mode_id": "FM-008",
+      "name": "High-high level trip",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-01-17",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-008",
+      "failure_mode_id": "FM-008",
+      "name": "Trend review for V-204",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-02-18",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-009",
+      "failure_mode_id": "FM-009",
+      "name": "Local inspection",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-01-24",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-009",
+      "failure_mode_id": "FM-009",
+      "name": "Trend review for P-205",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-03-01",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-010",
+      "failure_mode_id": "FM-010",
+      "name": "Solvent sampling",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-01-31",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-010",
+      "failure_mode_id": "FM-010",
+      "name": "Trend review for E-206",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-03-12",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-011",
+      "failure_mode_id": "FM-011",
+      "name": "Outlet moisture analyzer",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-02-07",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-011",
+      "failure_mode_id": "FM-011",
+      "name": "Trend review for D-210",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-03-23",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-012",
+      "failure_mode_id": "FM-012",
+      "name": "Bed differential pressure",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-02-14",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-012",
+      "failure_mode_id": "FM-012",
+      "name": "Trend review for V-210",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-04-03",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-013",
+      "failure_mode_id": "FM-013",
+      "name": "Position feedback",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-02-21",
+      "owner": "Maintenance",
+      "status": "Complete"
+    },
+    {
+      "id": "CM-013",
+      "failure_mode_id": "FM-013",
+      "name": "Trend review for XV-214",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-11-23",
+      "owner": "Reliability",
+      "status": "Complete"
+    },
+    {
+      "id": "PM-014",
+      "failure_mode_id": "FM-014",
+      "name": "Outlet temperature alarm",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-02-28",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-014",
+      "failure_mode_id": "FM-014",
+      "name": "Trend review for E-215",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-12-04",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-016",
+      "failure_mode_id": "FM-016",
+      "name": "Suction pressure monitoring",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-03-14",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-016",
+      "failure_mode_id": "FM-016",
+      "name": "Trend review for K-300",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-12-26",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-017",
+      "failure_mode_id": "FM-017",
+      "name": "Seal flow and pressure monitoring",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-03-21",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-017",
+      "failure_mode_id": "FM-017",
+      "name": "Trend review for K-301",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-01-06",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-018",
+      "failure_mode_id": "FM-018",
+      "name": "Discharge temperature alarm",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-03-28",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-018",
+      "failure_mode_id": "FM-018",
+      "name": "Trend review for E-303",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-01-17",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-019",
+      "failure_mode_id": "FM-019",
+      "name": "Low pressure trip",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-04-04",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-019",
+      "failure_mode_id": "FM-019",
+      "name": "Trend review for P-304",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-01-28",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-020",
+      "failure_mode_id": "FM-020",
+      "name": "Travel feedback and stroke test",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-04-11",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-020",
+      "failure_mode_id": "FM-020",
+      "name": "Trend review for FV-305",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-02-08",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-021",
+      "failure_mode_id": "FM-021",
+      "name": "Isolation register",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-11-27",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-021",
+      "failure_mode_id": "FM-021",
+      "name": "Trend review for U-400",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-02-19",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-022",
+      "failure_mode_id": "FM-022",
+      "name": "Flow trend",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-12-04",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-022",
+      "failure_mode_id": "FM-022",
+      "name": "Trend review for P-401",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-03-02",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-023",
+      "failure_mode_id": "FM-023",
+      "name": "Cooling water temperature alarm",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-12-11",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-023",
+      "failure_mode_id": "FM-023",
+      "name": "Trend review for E-402",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-03-13",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-024",
+      "failure_mode_id": "FM-024",
+      "name": "Pressure trend",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-12-18",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-024",
+      "failure_mode_id": "FM-024",
+      "name": "Trend review for PCV-403",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-03-24",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-025",
+      "failure_mode_id": "FM-025",
+      "name": "Level alarm",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-12-25",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-025",
+      "failure_mode_id": "FM-025",
+      "name": "Trend review for V-404",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-04-04",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-026",
+      "failure_mode_id": "FM-026",
+      "name": "Header pressure alarm",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-01-01",
+      "owner": "Maintenance",
+      "status": "Complete"
+    },
+    {
+      "id": "CM-026",
+      "failure_mode_id": "FM-026",
+      "name": "Trend review for U-500",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-11-24",
+      "owner": "Reliability",
+      "status": "Complete"
+    },
+    {
+      "id": "PM-027",
+      "failure_mode_id": "FM-027",
+      "name": "Pressure and running feedback",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-01-08",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-027",
+      "failure_mode_id": "FM-027",
+      "name": "Trend review for K-501",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-12-05",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-028",
+      "failure_mode_id": "FM-028",
+      "name": "Dew point alarm",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-01-15",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-028",
+      "failure_mode_id": "FM-028",
+      "name": "Trend review for D-502",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-12-16",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-029",
+      "failure_mode_id": "FM-029",
+      "name": "Drain inspection and pressure trend",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-01-22",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-029",
+      "failure_mode_id": "FM-029",
+      "name": "Trend review for V-503",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-12-27",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-031",
+      "failure_mode_id": "FM-031",
+      "name": "Protection relay indication",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-02-05",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-031",
+      "failure_mode_id": "FM-031",
+      "name": "Trend review for SW-600",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-01-18",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-032",
+      "failure_mode_id": "FM-032",
+      "name": "Protection relay and inspection",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-02-12",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-032",
+      "failure_mode_id": "FM-032",
+      "name": "Trend review for MCC-1",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-01-29",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-033",
+      "failure_mode_id": "FM-033",
+      "name": "Winding temperature indication",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-02-19",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-033",
+      "failure_mode_id": "FM-033",
+      "name": "Trend review for TX-602",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-02-09",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-034",
+      "failure_mode_id": "FM-034",
+      "name": "Battery discharge testing",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-02-26",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-034",
+      "failure_mode_id": "FM-034",
+      "name": "Trend review for UPS-603",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-02-20",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-035",
+      "failure_mode_id": "FM-035",
+      "name": "Scheduled start test",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-03-05",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-035",
+      "failure_mode_id": "FM-035",
+      "name": "Trend review for GEN-604",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-03-03",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-036",
+      "failure_mode_id": "FM-036",
+      "name": "Controller diagnostics",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-03-12",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-036",
+      "failure_mode_id": "FM-036",
+      "name": "Trend review for DCS-700",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-03-14",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-037",
+      "failure_mode_id": "FM-037",
+      "name": "Diagnostic checks and proof testing",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-03-19",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-037",
+      "failure_mode_id": "FM-037",
+      "name": "Trend review for SIS-701",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-03-25",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-038",
+      "failure_mode_id": "FM-038",
+      "name": "Independent pressure indication",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-03-26",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-038",
+      "failure_mode_id": "FM-038",
+      "name": "Trend review for PT-702",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-04-05",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-039",
+      "failure_mode_id": "FM-039",
+      "name": "Independent flow check",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-04-02",
+      "owner": "Maintenance",
+      "status": "Complete"
+    },
+    {
+      "id": "CM-039",
+      "failure_mode_id": "FM-039",
+      "name": "Trend review for FT-703",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-11-25",
+      "owner": "Reliability",
+      "status": "Complete"
+    },
+    {
+      "id": "PM-040",
+      "failure_mode_id": "FM-040",
+      "name": "Sample flow alarm",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2027-04-09",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-040",
+      "failure_mode_id": "FM-040",
+      "name": "Trend review for AI-704",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-12-06",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-041",
+      "failure_mode_id": "FM-041",
+      "name": "Export pressure and valve status",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-11-25",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-041",
+      "failure_mode_id": "FM-041",
+      "name": "Trend review for U-800",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-12-17",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-042",
+      "failure_mode_id": "FM-042",
+      "name": "Meter proving",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-12-02",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-042",
+      "failure_mode_id": "FM-042",
+      "name": "Trend review for FT-801",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2026-12-28",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-043",
+      "failure_mode_id": "FM-043",
+      "name": "Partial stroke testing",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-12-09",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-043",
+      "failure_mode_id": "FM-043",
+      "name": "Trend review for XV-802",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-01-08",
+      "owner": "Reliability",
+      "status": "Planned"
+    },
+    {
+      "id": "PM-044",
+      "failure_mode_id": "FM-044",
+      "name": "Cross-check against independent gauge",
+      "type": "PM",
+      "interval_days": 90,
+      "due_date": "2026-12-16",
+      "owner": "Maintenance",
+      "status": "Planned"
+    },
+    {
+      "id": "CM-044",
+      "failure_mode_id": "FM-044",
+      "name": "Trend review for PT-803",
+      "type": "CM",
+      "interval_days": 30,
+      "due_date": "2027-01-19",
+      "owner": "Reliability",
+      "status": "Planned"
+    }
+  ],
+  "actions": [
+    {
+      "id": "ACT-002",
+      "failure_mode_id": "FM-002",
+      "title": "Review bearing failure controls on P-101A",
+      "owner": "Operations",
+      "due_date": "2026-11-17",
+      "priority": "High",
+      "status": "Open"
+    },
+    {
+      "id": "ACT-005",
+      "failure_mode_id": "FM-005",
+      "title": "Review filter blockage controls on V-107",
+      "owner": "Reliability",
+      "due_date": "2026-11-20",
+      "priority": "Medium",
+      "status": "In progress"
+    },
+    {
+      "id": "ACT-007",
+      "failure_mode_id": "FM-007",
+      "title": "Review tube fouling controls on E-201",
+      "owner": "Reliability",
+      "due_date": "2026-11-22",
+      "priority": "High",
+      "status": "In progress"
+    },
+    {
+      "id": "ACT-010",
+      "failure_mode_id": "FM-010",
+      "title": "Review internal leakage controls on E-206",
+      "owner": "Operations",
+      "due_date": "2026-11-25",
+      "priority": "Medium",
+      "status": "Open"
+    },
+    {
+      "id": "ACT-012",
+      "failure_mode_id": "FM-012",
+      "title": "Review bed channeling controls on V-210",
+      "owner": "Operations",
+      "due_date": "2026-11-27",
+      "priority": "High",
+      "status": "Open"
+    },
+    {
+      "id": "ACT-017",
+      "failure_mode_id": "FM-017",
+      "title": "Review dry gas seal leakage controls on K-301",
+      "owner": "Reliability",
+      "due_date": "2026-12-02",
+      "priority": "High",
+      "status": "In progress"
+    },
+    {
+      "id": "ACT-020",
+      "failure_mode_id": "FM-020",
+      "title": "Review valve sticks shut controls on FV-305",
+      "owner": "Operations",
+      "due_date": "2026-12-05",
+      "priority": "High",
+      "status": "Open"
+    },
+    {
+      "id": "ACT-025",
+      "failure_mode_id": "FM-025",
+      "title": "Review overflow controls on V-404",
+      "owner": "Reliability",
+      "due_date": "2026-12-10",
+      "priority": "Medium",
+      "status": "In progress"
+    },
+    {
+      "id": "ACT-032",
+      "failure_mode_id": "FM-032",
+      "title": "Review busbar fault controls on MCC-1",
+      "owner": "Operations",
+      "due_date": "2026-12-17",
+      "priority": "High",
+      "status": "Open"
+    },
+    {
+      "id": "ACT-034",
+      "failure_mode_id": "FM-034",
+      "title": "Review battery capacity loss controls on UPS-603",
+      "owner": "Operations",
+      "due_date": "2026-12-19",
+      "priority": "High",
+      "status": "Open"
+    },
+    {
+      "id": "ACT-035",
+      "failure_mode_id": "FM-035",
+      "title": "Review fails to start controls on GEN-604",
+      "owner": "Reliability",
+      "due_date": "2026-12-20",
+      "priority": "Medium",
+      "status": "In progress"
+    },
+    {
+      "id": "ACT-037",
+      "failure_mode_id": "FM-037",
+      "title": "Review input fails latched controls on SIS-701",
+      "owner": "Reliability",
+      "due_date": "2026-12-22",
+      "priority": "High",
+      "status": "In progress"
+    },
+    {
+      "id": "ACT-040",
+      "failure_mode_id": "FM-040",
+      "title": "Review analyzer unavailable controls on AI-704",
+      "owner": "Operations",
+      "due_date": "2026-12-25",
+      "priority": "Medium",
+      "status": "Open"
+    },
+    {
+      "id": "ACT-043",
+      "failure_mode_id": "FM-043",
+      "title": "Review valve fails open on demand controls on XV-802",
+      "owner": "Reliability",
+      "due_date": "2026-12-28",
+      "priority": "High",
+      "status": "In progress"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+id,failure_mode_id,name,type,interval_days,due_date,owner,status
+PM-001,FM-001,Differential pressure trend,PM,90,2026-11-29,Maintenance,Planned
+CM-001,FM-001,Trend review for A-101,CM,30,2026-12-03,Reliability,Planned
+PM-002,FM-002,Vibration monitoring,PM,90,2026-12-06,Maintenance,Planned
+CM-002,FM-002,Trend review for P-101A,CM,30,2026-12-14,Reliability,Planned
+PM-003,FM-003,Auto-start proof test,PM,90,2026-12-13,Maintenance,Planned
+CM-003,FM-003,Trend review for P-101B,CM,30,2026-12-25,Reliability,Planned
+PM-004,FM-004,Flow and vibration alarms,PM,90,2026-12-20,Maintenance,Planned
+CM-004,FM-004,Trend review for F-105,CM,30,2027-01-05,Reliability,Planned
+PM-005,FM-005,Differential pressure alarm,PM,90,2026-12-27,Maintenance,Planned
+CM-005,FM-005,Trend review for V-107,CM,30,2027-01-16,Reliability,Planned
+PM-006,FM-006,Column differential pressure alarm,PM,90,2027-01-03,Maintenance,Planned
+CM-006,FM-006,Trend review for T-201,CM,30,2027-01-27,Reliability,Planned
+PM-007,FM-007,Approach temperature trend,PM,90,2027-01-10,Maintenance,Planned
+CM-007,FM-007,Trend review for E-201,CM,30,2027-02-07,Reliability,Planned
+PM-008,FM-008,High-high level trip,PM,90,2027-01-17,Maintenance,Planned
+CM-008,FM-008,Trend review for V-204,CM,30,2027-02-18,Reliability,Planned
+PM-009,FM-009,Local inspection,PM,90,2027-01-24,Maintenance,Planned
+CM-009,FM-009,Trend review for P-205,CM,30,2027-03-01,Reliability,Planned
+PM-010,FM-010,Solvent sampling,PM,90,2027-01-31,Maintenance,Planned
+CM-010,FM-010,Trend review for E-206,CM,30,2027-03-12,Reliability,Planned
+PM-011,FM-011,Outlet moisture analyzer,PM,90,2027-02-07,Maintenance,Planned
+CM-011,FM-011,Trend review for D-210,CM,30,2027-03-23,Reliability,Planned
+PM-012,FM-012,Bed differential pressure,PM,90,2027-02-14,Maintenance,Planned
+CM-012,FM-012,Trend review for V-210,CM,30,2027-04-03,Reliability,Planned
+PM-013,FM-013,Position feedback,PM,90,2027-02-21,Maintenance,Complete
+CM-013,FM-013,Trend review for XV-214,CM,30,2026-11-23,Reliability,Complete
+PM-014,FM-014,Outlet temperature alarm,PM,90,2027-02-28,Maintenance,Planned
+CM-014,FM-014,Trend review for E-215,CM,30,2026-12-04,Reliability,Planned
+PM-016,FM-016,Suction pressure monitoring,PM,90,2027-03-14,Maintenance,Planned
+CM-016,FM-016,Trend review for K-300,CM,30,2026-12-26,Reliability,Planned
+PM-017,FM-017,Seal flow and pressure monitoring,PM,90,2027-03-21,Maintenance,Planned
+CM-017,FM-017,Trend review for K-301,CM,30,2027-01-06,Reliability,Planned
+PM-018,FM-018,Discharge temperature alarm,PM,90,2027-03-28,Maintenance,Planned
+CM-018,FM-018,Trend review for E-303,CM,30,2027-01-17,Reliability,Planned
+PM-019,FM-019,Low pressure trip,PM,90,2027-04-04,Maintenance,Planned
+CM-019,FM-019,Trend review for P-304,CM,30,2027-01-28,Reliability,Planned
+PM-020,FM-020,Travel feedback and stroke test,PM,90,2027-04-11,Maintenance,Planned
+CM-020,FM-020,Trend review for FV-305,CM,30,2027-02-08,Reliability,Planned
+PM-021,FM-021,Isolation register,PM,90,2026-11-27,Maintenance,Planned
+CM-021,FM-021,Trend review for U-400,CM,30,2027-02-19,Reliability,Planned
+PM-022,FM-022,Flow trend,PM,90,2026-12-04,Maintenance,Planned
+CM-022,FM-022,Trend review for P-401,CM,30,2027-03-02,Reliability,Planned
+PM-023,FM-023,Cooling water temperature alarm,PM,90,2026-12-11,Maintenance,Planned
+CM-023,FM-023,Trend review for E-402,CM,30,2027-03-13,Reliability,Planned
+PM-024,FM-024,Pressure trend,PM,90,2026-12-18,Maintenance,Planned
+CM-024,FM-024,Trend review for PCV-403,CM,30,2027-03-24,Reliability,Planned
+PM-025,FM-025,Level alarm,PM,90,2026-12-25,Maintenance,Planned
+CM-025,FM-025,Trend review for V-404,CM,30,2027-04-04,Reliability,Planned
+PM-026,FM-026,Header pressure alarm,PM,90,2027-01-01,Maintenance,Complete
+CM-026,FM-026,Trend review for U-500,CM,30,2026-11-24,Reliability,Complete
+PM-027,FM-027,Pressure and running feedback,PM,90,2027-01-08,Maintenance,Planned
+CM-027,FM-027,Trend review for K-501,CM,30,2026-12-05,Reliability,Planned
+PM-028,FM-028,Dew point alarm,PM,90,2027-01-15,Maintenance,Planned
+CM-028,FM-028,Trend review for D-502,CM,30,2026-12-16,Reliability,Planned
+PM-029,FM-029,Drain inspection and pressure trend,PM,90,2027-01-22,Maintenance,Planned
+CM-029,FM-029,Trend review for V-503,CM,30,2026-12-27,Reliability,Planned
+PM-031,FM-031,Protection relay indication,PM,90,2027-02-05,Maintenance,Planned
+CM-031,FM-031,Trend review for SW-600,CM,30,2027-01-18,Reliability,Planned
+PM-032,FM-032,Protection relay and inspection,PM,90,2027-02-12,Maintenance,Planned
+CM-032,FM-032,Trend review for MCC-1,CM,30,2027-01-29,Reliability,Planned
+PM-033,FM-033,Winding temperature indication,PM,90,2027-02-19,Maintenance,Planned
+CM-033,FM-033,Trend review for TX-602,CM,30,2027-02-09,Reliability,Planned
+PM-034,FM-034,Battery discharge testing,PM,90,2027-02-26,Maintenance,Planned
+CM-034,FM-034,Trend review for UPS-603,CM,30,2027-02-20,Reliability,Planned
+PM-035,FM-035,Scheduled start test,PM,90,2027-03-05,Maintenance,Planned
+CM-035,FM-035,Trend review for GEN-604,CM,30,2027-03-03,Reliability,Planned
+PM-036,FM-036,Controller diagnostics,PM,90,2027-03-12,Maintenance,Planned
+CM-036,FM-036,Trend review for DCS-700,CM,30,2027-03-14,Reliability,Planned
+PM-037,FM-037,Diagnostic checks and proof testing,PM,90,2027-03-19,Maintenance,Planned
+CM-037,FM-037,Trend review for SIS-701,CM,30,2027-03-25,Reliability,Planned
+PM-038,FM-038,Independent pressure indication,PM,90,2027-03-26,Maintenance,Planned
+CM-038,FM-038,Trend review for PT-702,CM,30,2027-04-05,Reliability,Planned
+PM-039,FM-039,Independent flow check,PM,90,2027-04-02,Maintenance,Complete
+CM-039,FM-039,Trend review for FT-703,CM,30,2026-11-25,Reliability,Complete
+PM-040,FM-040,Sample flow alarm,PM,90,2027-04-09,Maintenance,Planned
+CM-040,FM-040,Trend review for AI-704,CM,30,2026-12-06,Reliability,Planned
+PM-041,FM-041,Export pressure and valve status,PM,90,2026-11-25,Maintenance,Planned
+CM-041,FM-041,Trend review for U-800,CM,30,2026-12-17,Reliability,Planned
+PM-042,FM-042,Meter proving,PM,90,2026-12-02,Maintenance,Planned
+CM-042,FM-042,Trend review for FT-801,CM,30,2026-12-28,Reliability,Planned
+PM-043,FM-043,Partial stroke testing,PM,90,2026-12-09,Maintenance,Planned
+CM-043,FM-043,Trend review for XV-802,CM,30,2027-01-08,Reliability,Planned
+PM-044,FM-044,Cross-check against independent gauge,PM,90,2026-12-16,Maintenance,Planned
+CM-044,FM-044,Trend review for PT-803,CM,30,2027-01-19,Reliability,Planned

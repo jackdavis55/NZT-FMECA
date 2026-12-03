@@ -1,0 +1,61 @@
+id,asset_id,name,cause,local_effect,plant_effect,controls,severity,likelihood,detection,status
+FM-001,A-101,Solvent foaming,Degradation products accumulate,Solvent carryover,Reduced capture efficiency,Differential pressure trend,3,2,2,Reviewed
+FM-001-B,A-101,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Reviewed
+FM-002,P-101A,Bearing failure,Lubrication degradation,Loss of circulation,Capture train trip,Vibration monitoring,5,4,4,Reviewed
+FM-002-B,P-101A,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Reviewed
+FM-003,P-101B,Failure to start,Starter relay degrades,Standby pump unavailable,Loss of backup circulation,Auto-start proof test,2,4,4,Approved
+FM-004,F-105,Loss of airflow,Fouling of fan impeller,Flow falls below setpoint,Capture throughput reduced,Flow and vibration alarms,3,1,1,Approved
+FM-005,V-107,Filter blockage,Solids loading,High pressure drop,Reduced solvent flow,Differential pressure alarm,4,2,2,Reviewed
+FM-006,T-201,Column flooding,Excess vapor generation,Loss of separation,Reduced CO₂ production,Column differential pressure alarm,2,3,3,Approved
+FM-006-B,T-201,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Approved
+FM-007,E-201,Tube fouling,Solvent deposits,Low heat transfer,Reduced regeneration capacity,Approach temperature trend,5,4,4,Reviewed
+FM-007-B,E-201,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Reviewed
+FM-008,V-204,High liquid level,Outlet restriction,Liquid carryover,Moisture spike at treatment inlet,High-high level trip,4,1,1,Draft
+FM-009,P-205,Seal leak,Seal faces wear,Loss of containment,Regeneration train interruption,Local inspection,2,2,2,Reviewed
+FM-010,E-206,Internal leakage,Tube corrosion,Solvent cross-contamination,Increased regeneration duty,Solvent sampling,3,3,3,Approved
+FM-011,D-210,Moisture breakthrough,Desiccant exhaustion,Elevated outlet moisture,Off-spec export,Outlet moisture analyzer,4,4,4,Approved
+FM-011-B,D-210,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Approved
+FM-012,V-210,Bed channeling,Packing settles,Uneven contacting,Shortened drying cycle,Bed differential pressure,5,4,4,Reviewed
+FM-012-B,V-210,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Reviewed
+FM-013,XV-214,Fails to travel,Actuator air restriction,Bed sequence interrupted,Treatment capacity lost,Position feedback,3,2,2,Reviewed
+FM-014,E-215,Loss of heat duty,Heating element fails,Incomplete regeneration,Reduced dryer availability,Outlet temperature alarm,4,3,3,Approved
+FM-016,K-300,Train trips,Unstable suction pressure,Loss of discharge pressure,Export interruption,Suction pressure monitoring,3,1,1,Draft
+FM-016-B,K-300,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Draft
+FM-017,K-301,Dry gas seal leakage,Seal contamination,Seal vent flow increases,Compressor trip and export loss,Seal flow and pressure monitoring,5,5,4,Reviewed
+FM-017-B,K-301,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Reviewed
+FM-018,E-303,Cooling loss,Cooling circuit restriction,Discharge temperature rises,Compression derate,Discharge temperature alarm,2,3,3,Approved
+FM-019,P-304,Low oil pressure,Suction strainer blocks,Lubrication falls below limit,Compressor trip,Low pressure trip,3,4,4,Approved
+FM-020,FV-305,Valve sticks shut,Stem friction,Surge protection impaired,Compressor damage,Travel feedback and stroke test,5,4,4,Reviewed
+FM-021,U-400,Header isolation,Valve position error,Utility supply interrupted,Multiple systems derate,Isolation register,2,2,2,Reviewed
+FM-021-B,U-400,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Reviewed
+FM-022,P-401,Impeller erosion,Suspended particles,Reduced cooling flow,Reduced compression throughput,Flow trend,3,3,3,Approved
+FM-022-B,P-401,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Approved
+FM-023,E-402,Fan speed loss,Drive fault,Warm return water,Reduced cooling margin,Cooling water temperature alarm,4,4,4,Approved
+FM-024,PCV-403,Regulator hunts,Controller tuning drift,Unstable steam pressure,Regeneration variability,Pressure trend,2,1,1,Draft
+FM-025,V-404,Overflow,Return pump unavailable,Loss of condensate,Increased utility demand,Level alarm,3,2,2,Reviewed
+FM-026,U-500,Supply pressure low,Demand exceeds capacity,Pneumatic reserve depleted,Loss of valve availability,Header pressure alarm,4,3,3,Approved
+FM-026-B,U-500,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Approved
+FM-027,K-501,Compressor unloads,Unloader valve fails,Reduced air capacity,Valve actuation restricted,Pressure and running feedback,2,4,4,Approved
+FM-027-B,K-501,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Approved
+FM-028,D-502,Dew point rises,Desiccant depleted,Moisture enters header,Valve actuator sticking,Dew point alarm,3,1,1,Approved
+FM-029,V-503,Receiver leakage,Drain valve sticks open,Buffer capacity drops,Low pressure during demand peaks,Drain inspection and pressure trend,4,2,2,Reviewed
+FM-031,SW-600,Feeder trip,Insulation degradation,Supply interruption,Capture throughput loss,Protection relay indication,3,4,4,Approved
+FM-031-B,SW-600,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Approved
+FM-032,MCC-1,Busbar fault,Insulation tracking,Multiple motor feeders lost,Capture train unavailable,Protection relay and inspection,5,4,4,Draft
+FM-032-B,MCC-1,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Draft
+FM-033,TX-602,Overtemperature,Cooling path obstructed,Reduced loading capability,Auxiliary feeders constrained,Winding temperature indication,2,2,2,Reviewed
+FM-034,UPS-603,Battery capacity loss,Cell degradation,Short backup duration,Control availability reduced,Battery discharge testing,5,4,4,Reviewed
+FM-035,GEN-604,Fails to start,Starting battery depleted,Standby power unavailable,Essential service availability reduced,Scheduled start test,4,4,4,Approved
+FM-036,DCS-700,Controller unavailable,Backplane hardware fault,Loss of control group,Process derates or trips,Controller diagnostics,2,1,1,Approved
+FM-036-B,DCS-700,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Approved
+FM-037,SIS-701,Input fails latched,Input module fault,Trip demand not detected,Protective function impaired,Diagnostic checks and proof testing,5,4,5,Reviewed
+FM-037-B,SIS-701,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Reviewed
+FM-038,PT-702,Pressure reading frozen,Impulse line blockage,Pressure drift undetected,Control response degraded,Independent pressure indication,4,3,3,Approved
+FM-039,FT-703,Reading drifts,Sensor deposits,Incorrect flow feedback,Capture efficiency falls,Independent flow check,2,4,4,Approved
+FM-040,AI-704,Analyzer unavailable,Sample filter blockage,Quality reading lost,Export quality unavailable,Sample flow alarm,3,1,1,Draft
+FM-041,U-800,Export isolation,Boundary shutdown demand,Transfer stops,Capture curtailment,Export pressure and valve status,4,2,2,Reviewed
+FM-041-B,U-800,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Reviewed
+FM-042,FT-801,Measurement drift,Sensor calibration drift,Uncertain metered volume,Export reconciliation error,Meter proving,2,3,3,Approved
+FM-042-B,FT-801,Performance degrades,Gradual drift during service,Equipment loses operating margin,Plant availability declines,Operating trend review,3,2,3,Approved
+FM-043,XV-802,Valve fails open on demand,Actuator coupling shears,Boundary isolation unavailable,Isolation function compromised,Partial stroke testing,5,4,4,Reviewed
+FM-044,PT-803,Pressure reading biased,Sensor degradation,Incorrect export pressure,Boundary control degraded,Cross-check against independent gauge,4,1,1,Approved

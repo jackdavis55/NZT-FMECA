@@ -1,0 +1,15 @@
+id,failure_mode_id,title,owner,due_date,priority,status
+ACT-002,FM-002,Review bearing failure controls on P-101A,Operations,2026-11-17,High,Open
+ACT-005,FM-005,Review filter blockage controls on V-107,Reliability,2026-11-20,Medium,In progress
+ACT-007,FM-007,Review tube fouling controls on E-201,Reliability,2026-11-22,High,In progress
+ACT-010,FM-010,Review internal leakage controls on E-206,Operations,2026-11-25,Medium,Open
+ACT-012,FM-012,Review bed channeling controls on V-210,Operations,2026-11-27,High,Open
+ACT-017,FM-017,Review dry gas seal leakage controls on K-301,Reliability,2026-12-02,High,In progress
+ACT-020,FM-020,Review valve sticks shut controls on FV-305,Operations,2026-12-05,High,Open
+ACT-025,FM-025,Review overflow controls on V-404,Reliability,2026-12-10,Medium,In progress
+ACT-032,FM-032,Review busbar fault controls on MCC-1,Operations,2026-12-17,High,Open
+ACT-034,FM-034,Review battery capacity loss controls on UPS-603,Operations,2026-12-19,High,Open
+ACT-035,FM-035,Review fails to start controls on GEN-604,Reliability,2026-12-20,Medium,In progress
+ACT-037,FM-037,Review input fails latched controls on SIS-701,Reliability,2026-12-22,High,In progress
+ACT-040,FM-040,Review analyzer unavailable controls on AI-704,Operations,2026-12-25,Medium,Open
+ACT-043,FM-043,Review valve fails open on demand controls on XV-802,Reliability,2026-12-28,High,In progress

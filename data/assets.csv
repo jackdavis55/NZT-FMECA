@@ -1,0 +1,46 @@
+id,system_id,parent_id,tag,name,function
+A-101,CAP,,A-101,CO₂ absorber,Absorb CO₂ into circulating solvent
+P-101A,CAP,A-101,P-101A,Amine circulation pump,Circulate lean amine to the absorber
+P-101B,CAP,A-101,P-101B,Standby circulation pump,Provide standby solvent circulation
+F-105,CAP,A-101,F-105,Flue gas booster fan,Maintain gas flow into the absorber
+V-107,CAP,A-101,V-107,Solvent filter,Remove particulate from solvent
+T-201,STR,,T-201,Solvent stripper,Separate CO₂ from rich solvent
+E-201,STR,T-201,E-201,Stripper reboiler,Supply regeneration duty
+V-204,STR,T-201,V-204,Reflux drum,Collect condensed stripper overhead
+P-205,STR,T-201,P-205,Reflux pump,Return condensate to the stripper
+E-206,STR,T-201,E-206,Rich lean exchanger,Recover solvent heat
+D-210,DRY,,D-210,Dehydration train,Remove water from the product stream
+V-210,DRY,D-210,V-210,Adsorber bed,Adsorb water during service
+XV-214,DRY,D-210,XV-214,Dryer switching valve,Switch beds between service and regeneration
+E-215,DRY,D-210,E-215,Regeneration heater,Heat regeneration gas
+AI-216,DRY,D-210,AI-216,Moisture analyzer,Verify water content at dryer outlet
+K-300,CMP,,K-300,Compression train,Deliver pressurised CO₂
+K-301,CMP,K-300,K-301,CO₂ compressor,Compress dry CO₂
+E-303,CMP,K-300,E-303,Compressor aftercooler,Control discharge temperature
+P-304,CMP,K-300,P-304,Lube oil pump,Supply bearing lubrication
+FV-305,CMP,K-300,FV-305,Anti-surge valve,Recycle flow during low throughput
+U-400,UTL,,U-400,Utility header,Distribute shared process services
+P-401,UTL,U-400,P-401,Cooling water pump,Circulate cooling water
+E-402,UTL,U-400,E-402,Cooling tower cell,Reject plant heat
+PCV-403,UTL,U-400,PCV-403,Steam pressure station,Supply reduced-pressure steam
+V-404,UTL,U-400,V-404,Condensate receiver,Collect steam condensate
+U-500,IA,,U-500,Pneumatic utilities,Distribute dry air and nitrogen
+K-501,IA,U-500,K-501,Air compressor,Maintain instrument air pressure
+D-502,IA,U-500,D-502,Instrument air dryer,Maintain low dew point
+V-503,IA,U-500,V-503,Air receiver,Buffer transient air demand
+PCV-504,IA,U-500,PCV-504,Nitrogen regulator,Regulate blanket gas pressure
+SW-600,ELE,,SW-600,Main switchboard,Distribute high-voltage power
+MCC-1,ELE,SW-600,MCC-1,Motor control centre,Feed capture and utility motors
+TX-602,ELE,SW-600,TX-602,Auxiliary transformer,Supply low-voltage auxiliaries
+UPS-603,ELE,SW-600,UPS-603,Control UPS,Bridge short interruptions to control loads
+GEN-604,ELE,SW-600,GEN-604,Standby generator,Supply essential services during outages
+DCS-700,INS,,DCS-700,Control system,Coordinate plant process control
+SIS-701,INS,DCS-700,SIS-701,Safety controller,Process protective trip inputs
+PT-702,INS,DCS-700,PT-702,Absorber pressure transmitter,Measure absorber pressure
+FT-703,INS,DCS-700,FT-703,Solvent flow transmitter,Measure lean solvent circulation
+AI-704,INS,DCS-700,AI-704,CO₂ gas analyzer,Measure product CO₂ composition
+U-800,EXP,,U-800,Export station,Route compliant CO₂ to export
+FT-801,EXP,U-800,FT-801,Fiscal flow meter,Record export flow
+XV-802,EXP,U-800,XV-802,Export isolation valve,Isolate the export boundary
+PT-803,EXP,U-800,PT-803,Export pressure transmitter,Monitor pressure at the boundary
+V-804,EXP,U-800,V-804,Export knock-out vessel,Collect residual liquid upstream of transfer

@@ -1,0 +1,10 @@
+id,asset_id,failure_mode_id,redundancy,rationale,mitigation,status
+SPV-002,P-101A,FM-002,Partial,Capture train trip. Confirm available redundancy and recovery.,Verify effectiveness of vibration monitoring and review contingency.,Open
+SPV-007,E-201,FM-007,None,Reduced regeneration capacity. Confirm available redundancy and recovery.,Verify effectiveness of approach temperature trend and review contingency.,Open
+SPV-012,V-210,FM-012,None,Shortened drying cycle. Confirm available redundancy and recovery.,Verify effectiveness of bed differential pressure and review contingency.,Mitigated
+SPV-017,K-301,FM-017,None,Compressor trip and export loss. Confirm available redundancy and recovery.,Verify effectiveness of seal flow and pressure monitoring and review contingency.,Open
+SPV-020,FV-305,FM-020,None,Compressor damage. Confirm available redundancy and recovery.,Verify effectiveness of travel feedback and stroke test and review contingency.,Open
+SPV-032,MCC-1,FM-032,None,Capture train unavailable. Confirm available redundancy and recovery.,Verify effectiveness of protection relay and inspection and review contingency.,Open
+SPV-034,UPS-603,FM-034,Partial,Control availability reduced. Confirm available redundancy and recovery.,Verify effectiveness of battery discharge testing and review contingency.,Open
+SPV-037,SIS-701,FM-037,None,Protective function impaired. Confirm available redundancy and recovery.,Verify effectiveness of diagnostic checks and proof testing and review contingency.,Open
+SPV-043,XV-802,FM-043,None,Isolation function compromised. Confirm available redundancy and recovery.,Verify effectiveness of partial stroke testing and review contingency.,Open

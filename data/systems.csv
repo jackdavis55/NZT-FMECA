@@ -1,0 +1,10 @@
+id,plant_id,name,description
+CAP,NZT-DEMO,Amine Capture,Absorb CO₂ from conditioned flue gas.
+STR,NZT-DEMO,CO₂ Stripping & Reboiler,Regenerate rich amine and release captured CO₂.
+DRY,NZT-DEMO,CO₂ Dehydration & Purification,Meet product moisture and quality limits.
+CMP,NZT-DEMO,CO₂ Compression,Raise CO₂ to export pressure.
+UTL,NZT-DEMO,Process Utilities,Provide steam and cooling water.
+IA,NZT-DEMO,Instrument Air & Nitrogen,Supply clean instrument air and inert gas.
+ELE,NZT-DEMO,Electrical Distribution,Distribute normal and standby power.
+INS,NZT-DEMO,Instrumentation & Controls,"Provide monitoring, regulatory control and protection."
+EXP,NZT-DEMO,CO₂ Metering & Transfer,Meter and isolate CO₂ at the export boundary.
